@@ -147,3 +147,12 @@ pip install numpy pandas scikit-learn matplotlib tensorflow
 ```
 
 各子项目依赖以目录内 `requirements.txt` / notebook 为准。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/ml-coursework" width="100%"></a>
+
+<sub>98 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
