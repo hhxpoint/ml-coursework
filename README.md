@@ -120,6 +120,15 @@ python -m py_compile face/*.py catdog/*.py birdclef2026/*.py DL/*.py
 
 ---
 
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/ml-coursework" width="100%"></a>
+
+<sub>98 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
+
 ## License
 
 代码 MIT License，详见 [LICENSE](LICENSE)。数据集、预训练模型、课程报告遵循各自来源许可。
@@ -148,11 +157,3 @@ pip install numpy pandas scikit-learn matplotlib tensorflow
 
 各子项目依赖以目录内 `requirements.txt` / notebook 为准。
 
-<!-- project-chart:start -->
-
-## Project Composition
-
-<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/ml-coursework" width="100%"></a>
-
-<sub>98 files by type · snapshot 2026-12-02</sub>
-<!-- project-chart:end -->
